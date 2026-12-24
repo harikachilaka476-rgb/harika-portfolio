@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Chilaka Harika, a computer science student interested in technology, programming and creative problem solving.">
+  <meta name="theme-color" content="#F6F1E7">
+  <title>Chilaka Harika — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="#home" class="logo">CH<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" id="themeToggle"
+        aria-label="Switch to dark mode">
+        <span id="themeIcon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero section-padding" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">
+          COMPUTER SCIENCE STUDENT
+          <span class="eyebrow-line"></span>
+          PORTFOLIO 2026
+        </p>
+
+        <h1>
+          Chilaka<br>
+          <span>Harika</span><span class="accent-dot">.</span>
+        </h1>
+
+        <p class="hero-description">
+          Curious by nature. Interested in technology.
+          Always learning, exploring and building new things.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button-primary">
+            Explore my work <span>↗</span>
+          </a>
+          <a href="#contact" class="text-link">Get in touch</a>
+        </div>
+
+        <div class="hero-bottom">
+          <span>BASED IN INDIA</span>
+          <span>OPEN TO LEARNING & OPPORTUNITIES</span>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <img src="photo.jpg" alt="Portrait of Chilaka Harika"
+          class="hero-image">
+        <p class="image-caption">A little about me, through my work.</p>
+        <span class="image-number">01 / 04</span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding reveal" id="about">
+      <div class="section-heading">
+        <p class="section-index">01 — ABOUT</p>
+        <h2>A mind that<br><em>loves to explore.</em></h2>
+      </div>
+
+      <div class="about-content">
+        <p class="about-lead">
+          Hello, I'm Harika — a student with a curious mind and a
+          growing interest in the world of technology.
+        </p>
+
+        <p class="about-text">
+          I enjoy discovering how things work, learning new
+          programming concepts and turning ideas into practical
+          projects. My journey in computer science is still
+          unfolding, and every new challenge gives me an opportunity
+          to understand something differently.
+        </p>
+
+        <p class="about-text">
+          From experimenting with web technologies to exploring
+          problem-solving through code, I believe that learning
+          happens one small step at a time.
+        </p>
+
+        <a href="#contact" class="underlined-link">
+          Let's connect <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section-padding reveal" id="skills">
+      <div class="section-heading">
+        <p class="section-index">02 — WHAT I EXPLORE</p>
+        <h2>Tools, ideas<br> & <em>curiosity.</em></h2>
+      </div>
+
+      <div class="skills-content">
+        <div class="skill-group">
+          <p class="skill-label">01 / WEB DEVELOPMENT</p>
+          <h3>Building for the web</h3>
+          <p>HTML · CSS · JavaScript</p>
+        </div>
+
+        <div class="skill-group">
+          <p class="skill-label">02 / PROGRAMMING</p>
+          <h3>Learning through code</h3>
+          <p>Python · C</p>
+        </div>
+
+        <div class="skill-group">
+          <p class="skill-label">03 / CREATIVE & TECHNICAL</p>
+          <h3>Exploring new possibilities</h3>
+          <p>Problem Solving · UI Design · GitHub</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section-padding reveal" id="projects">
+      <div class="projects-top">
+        <div class="section-heading">
+          <p class="section-index">03 — SELECTED WORK</p>
+          <h2>Things I've<br><em>been building.</em></h2>
+        </div>
+
+        <p class="projects-intro">
+          A collection of ideas and experiments shaped by
+          learning, curiosity and a desire to create useful things.
+        </p>
+      </div>
+
+      <div class="project-list">
+
+        <article class="project-row">
+          <div class="project-number">01</div>
+
+          <div class="project-information">
+            <p class="project-type">WEB DEVELOPMENT / STUDENT PROJECT</p>
+            <h3>AttendX</h3>
+            <p class="project-description">
+              An Attendance Management System developed to
+              digitally record, track and manage student and
+              faculty attendance. Designed to reduce manual work
+              while improving accuracy and efficiency.
+            </p>
+
+            <div class="project-tags">
+              <span>Attendance Management</span>
+              <span>Web Application</span>
+              <span>Academic Project</span>
+            </div>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/harikachilaka006-rgb/attendx-attendance-system"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="View AttendX on GitHub">
+            View project <span>↗</span>
+          </a>
+        </article>
+
+      </div>
+
+      <p class="project-note">
+        More experiments, ideas and projects are part of the journey.
+      </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding reveal" id="contact">
+      <p class="section-index">04 — LET'S CONNECT</p>
+
+      <h2>
+        Have something<br>
+        <em>in mind?</em>
+      </h2>
+
+      <p class="contact-description">
+        Whether it's an interesting idea, a learning opportunity
+        or simply a conversation about technology, I'd love to hear
+        from you.
+      </p>
+
+      <a href="mailto:harikachilaka476@gmail.com"
+         class="contact-email">
+        harikachilaka476@gmail.com <span>↗</span>
+      </a>
+
+      <div class="social-links">
+        <a href="https://github.com/harikachilaka476-rgb"
+           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+        <a href="https://www.linkedin.com/in/harika-chilaka-323984445/"
+           target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+        <a href="mailto:harikachilaka476@gmail.com">Email ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <a href="#home" class="footer-logo">CH.</a>
+    <p>Designed & built with curiosity.</p>
+    <p>© <span id="year">2026</span> Chilaka Harika</p>
+  </footer>
+
+</body>
+</html>
